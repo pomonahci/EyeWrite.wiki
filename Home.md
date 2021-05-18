@@ -1,4 +1,4 @@
 Welcome to the EyeWrite wiki!
 
-Pages
+Guides
 * [[Development Guide|Development Guide]]
