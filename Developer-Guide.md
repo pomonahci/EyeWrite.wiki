@@ -1,8 +1,4 @@
-## Intro to EyeWrite UI
-* Left Panel: User list, visualization control, and audio toggles.
-* Main Panel: Rich Text Editor (Firepad, Code Mirror) with toolbar at the top.
-
-## Code Organization
+## Code Organization (where to find things)
 | Content                       | Location                                                      |
 | ----------------------------- | ------------------------------------------------------------- |
 | home page                     | index.html                                                    |
