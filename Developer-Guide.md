@@ -12,5 +12,5 @@
 Note: any changes made in the javascript files will likely require changes in the html files.
 
 ## Deploying
-* Push changes to GitHub repo.
-* Log into the HCI server (requires a VPN connection), go to the project folder in the web directory, and pull changes.
+1. Push changes to GitHub repo.
+2. Log into the HCI server (requires a VPN connection), go to the project folder in the web directory, and pull changes.
